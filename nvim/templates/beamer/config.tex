@@ -1,0 +1,61 @@
+\usetheme{CambridgeUS}
+\usecolortheme{beaver}
+
+\setbeamertemplate{itemize item}{\small$\blacktriangleright$}
+\setbeamertemplate{itemize subitem}{\scriptsize$\triangleright$}
+
+\setbeamertemplate{enumerate item}{\textbf{\insertenumlabel.}}
+\setbeamertemplate{enumerate subitem}{\textbf{\insertenumlabel.}}
+
+\setbeamercolor{itemize item}{fg=red!70!black}
+\setbeamercolor{itemize subitem}{fg=red!70!black}
+\setbeamercolor{enumerate item}{fg=red!70!black}
+
+\setbeamertemplate{navigation symbols}{}
+
+\setbeamercolor{title}{fg=white,bg=red!70!black}
+\setbeamercolor{frametitle}{fg=white,bg=red!70!black}
+
+% Block title
+\setbeamercolor{block title}{bg=red!70!black, fg=white}
+
+% Block body
+\setbeamercolor{block body}{bg=red!10, fg=black}
+
+% Example blocks
+\setbeamercolor{block title example}{bg=green!60!black, fg=white}
+\setbeamercolor{block body example}{bg=green!10, fg=black}
+
+% Alert blocks (remarks, warnings)
+\setbeamercolor{block title alerted}{bg=orange!80!black, fg=white}
+\setbeamercolor{block body alerted}{bg=orange!15, fg=black}
+
+% Amsthm format
+\newtheoremstyle{bfnote}%
+{}{}%
+{\itshape}{}%
+{\bfseries}{.}%
+{ }%
+{\thmname{#1}\thmnumber{ #2}\thmnote{ (#3)}}
+
+\theoremstyle{bfnote}
+\newtheorem{proposition}[theorem]{Proposición}
+
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}[theorem]
+
+\theoremstyle{plain}
+\newtheorem{assumption}{Supuesto}
+
+% Operators
+\DeclareMathOperator{\sgn}{sgn}
+\DeclareMathOperator{\sen}{sen}
+\DeclareMathOperator{\tg}{tg}
+\DeclareMathOperator{\rg}{rg}
+\DeclareMathOperator*{\argmin}{argmin}
+\DeclareMathOperator{\lin}{lin}
+\DeclareMathOperator{\Span}{span}
+
+\renewcommand{\emptyset}{\varnothing}
+
+\bibliography{references.bib}

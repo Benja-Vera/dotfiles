@@ -1,0 +1,17 @@
+# Ignore everything by default
+*
+
+# Files and folders to un-ignore
+!.gitignore
+
+!nvim/
+!nvim/**
+
+!yazi/
+!yazi/**
+
+!zathura/
+!zathura/**
+
+!kitty/
+!kitty/**
