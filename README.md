@@ -4,10 +4,10 @@
 
 ### Some essential tools
 
-Install `rsync`, `curl` and `git` as basic tools for my work
+Install `rsync`, `curl` and `git` as basic tools for my work, as well as the `zathura` PDF viewer
 
 ```bash
-sudo apt install rsync curl git
+sudo apt install rsync curl git zathura
 ```
 
 GitHub authentication must be set up. This requires running
