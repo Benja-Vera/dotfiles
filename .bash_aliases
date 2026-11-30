@@ -1,0 +1,6 @@
+alias la='ls -A'
+alias cls='clear'
+alias :q='exit'
+alias python='python3'
+alias ls='eza --color=always --long --git --no-filesize --icons=always --no-time --no-user --no-permissions'
+alias vim='nvim'

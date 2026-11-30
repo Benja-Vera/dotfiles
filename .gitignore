@@ -4,6 +4,7 @@
 # Files and folders to un-ignore
 !.gitignore
 !README.md
+!.bash_aliases
 
 !nvim/
 !nvim/**
