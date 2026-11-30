@@ -52,7 +52,7 @@ sudo apt install wl-copy
 
 If only `X11` is available, install `xclip` instead.
 
-The yazi file manager can also be installed along with all its dependencies (check against [the documentation][https://yazi-rs.github.io/docs/installation#homebrew]):
+The yazi file manager can also be installed along with all its dependencies (check against [the documentation](https://yazi-rs.github.io/docs/installation#homebrew)):
 
 ```bash
 brew install yazi ffmpeg-full sevenzip jq poppler fd ripgrep fzf zoxide resvg imagemagick-full font-symbols-only-nerd-font
