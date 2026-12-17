@@ -7,6 +7,9 @@ if is_windows then
     vim.g.sqlite_clib_path = "C:/Users/benja/sqlite3.dll"
 end
 
+-- Set spelling language (does not turn on spelling, that is done per filetype)
+vim.opt.spelllang = { "en" }
+
 -- Set to true if you have a Nerd Font installed and selected in the terminal
 vim.g.have_nerd_font = false
 

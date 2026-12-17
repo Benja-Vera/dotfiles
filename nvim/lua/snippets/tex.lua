@@ -100,37 +100,6 @@ M = {
         t("}"),
     }),
 
-    -- text color
-    s({ trig = "COLOR" }, {
-        t("\\textcolor{"),
-        c(1, {
-            sn(nil, {
-                i(1, "ForestGreen"),
-                t({ "}{", "\t" }),
-                i(2, "body"),
-                t({ "", "}", "" }),
-            }),
-            sn(nil, {
-                i(1, "magenta"),
-                t({ "}{", "\t" }),
-                i(2, "body"),
-                t({ "", "}", "" }),
-            }),
-            sn(nil, {
-                i(1, "Blue"),
-                t({ "}{", "\t" }),
-                i(2, "body"),
-                t({ "", "}", "" }),
-            }),
-            sn(nil, {
-                i(1, "Turquoise"),
-                t({ "}{", "\t" }),
-                i(2, "body"),
-                t({ "", "}", "" }),
-            }),
-        }),
-    }),
-
     -- center
     s({ trig = "BCEN", wordTrig = true, snippetType = "autosnippet", condition = line_begin }, {
         t({ "\\begin{center}", "\t" }),

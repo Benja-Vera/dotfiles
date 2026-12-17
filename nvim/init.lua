@@ -788,7 +788,7 @@ require("blink.cmp").setup({
         default = { "lsp", "path", "snippets", "omni", "references", "eqref" },
 
         per_filetype = {
-            tex = { "path", "snippets", "omni", "references" },
+            tex = { "lsp", "path", "snippets", "omni", "references" }, -- I'm indecisive about having LSP. It is good for completing colors, but it provokes duplication with vimtex's omni source.
         },
 
         providers = {

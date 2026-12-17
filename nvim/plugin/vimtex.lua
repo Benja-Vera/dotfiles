@@ -12,4 +12,5 @@ elseif is_linux then
 end
 vim.g.vimtex_imaps_leader = "~"
 vim.g.vimtex_quickfix_autoclose_after_keystrokes = 2
-vim.g.vimtex_fold_enabled = true
+-- I prefer not to have folds for now, but I change my mind often
+-- vim.g.vimtex_fold_enabled = true

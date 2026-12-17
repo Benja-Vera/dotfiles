@@ -7,7 +7,6 @@ ls.add_snippets("tex", require("snippets.general.common"))
 ls.add_snippets("tex", require("snippets.general.fractions"))
 
 vim.opt_local.spell = true
-vim.opt_local.spelllang = { "en" }
 
 local opts = { noremap = true }
 vim.keymap.set("n", "j", "gj", opts)
